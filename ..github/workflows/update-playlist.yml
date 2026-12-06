@@ -1,0 +1,41 @@
+name: Update IPTV SK CZ
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Merge playlists
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+
+          urls = [
+              "https://iptv-org.github.io/iptv/countries/sk.m3u",
+              "https://iptv-org.github.io/iptv/countries/cz.m3u"
+          ]
+
+          with open("SK_CZ.m3u", "w", encoding="utf-8") as out:
+              out.write("#EXTM3U\n")
+              for url in urls:
+                  data = urllib.request.urlopen(url).read().decode("utf-8")
+                  for line in data.splitlines():
+                      if line.strip() and not line.startswith("#EXTM3U"):
+                          out.write(line + "\n")
+          PY
+
+      - name: Save playlist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SK_CZ.m3u
+          git diff --cached --quiet || (git commit -m "Update IPTV playlist" && git push)
