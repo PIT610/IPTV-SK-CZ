@@ -521,3 +521,51 @@ http://slovanet-livestream.ceelabs.com:1935/live/VioTV.stream_transcoded/playlis
 https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8
 #EXTINF:-1 tvg-name="CS Mystery" group-title="CZ",CS Mystery
 http://88.212.15.50/live/cs_mystery_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="Filmy",Cinemax
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax 2" group-title="Filmy",Cinemax 2
+http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ Cinema" group-title="Filmy",JOJ Cinema
+http://88.212.15.47/live/test_joj_cinema_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Nova Cinema" group-title="Filmy",Nova Cinema
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaCinema
+#EXTINF:-1 tvg-name="Film+" group-title="Filmy",Film+
+http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ Plus HD" group-title="Slovensko",JOJ Plus HD
+http://88.212.15.47/live/test_pluska_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="TV JOJ HD" group-title="Slovensko",TV JOJ HD
+http://88.212.15.50/live/test_joj_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Doma HD" group-title="Slovensko",Doma HD
+http://88.212.15.50/live/test_doma_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima Krimi (CZ)" group-title="Česko",Prima Krimi (CZ)
+http://88.212.15.50/live/test_prima_krimi_cz/playlist.m3u8
+#EXTINF:-1 tvg-name="Prima Krimi (SK)" group-title="Slovensko",Prima Krimi (SK)
+http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="CS Film" group-title="Filmy",CS Film
+http://88.212.15.50/live/cs_film_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="CS Horror" group-title="Filmy",CS Horror
+https://santovic-test.6f.sk/sktv-forwarders/get.php?x=CSHorror
+#EXTINF:-1 tvg-name="Prima Max HD" group-title="Filmy",Prima Max HD
+http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8
+#EXTINF:-1 tvg-name="AMC" group-title="Filmy",AMC
+http://88.212.7.14/live/test_amc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Dajto HD" group-title="Slovensko",Dajto HD
+http://88.212.15.50/live/test_dajto_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ Krimi (WAU)" group-title="Slovensko",JOJ Krimi (WAU)
+http://88.212.15.47/live/test_wau_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="JOJ Family" group-title="Slovensko",JOJ Family
+http://88.212.15.50/live/joj_family_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="CS History" group-title="Česko",CS History
+http://88.212.15.50/live/cs_history_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Seznam.cz HD (CZ)" group-title="Česko",Seznam.cz HD
+http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Seznam TV FHD (SK)" group-title="Slovensko",Seznam TV FHD
+http://88.212.15.50/live/test_seznam_tv_atktv/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Barrandov" group-title="Česko",TV Barrandov
+http://88.212.15.50/live/test_barrandov/playlist.m3u8
+#EXTINF:-1 tvg-name="Markíza HD" group-title="Slovensko",Markíza HD
+https://cdnsk003.panaccess.com/local/Markiza/index.m3u8
+#EXTINF:-1 tvg-name="Nova Krimi" group-title="Česko",Nova Krimi
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaGold
+#EXTINF:-1 tvg-name="Nova Fun HD" group-title="Česko",Nova Fun HD
+https://sktv.mxnticek.eu/new/stream.php?ch=NovaFun
